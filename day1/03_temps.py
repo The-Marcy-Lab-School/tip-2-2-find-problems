@@ -24,6 +24,13 @@ def first_nice_day_else(temps):
             return None
 
 
+def first_nice_index(temps):
+    for i in range(len(temps)):
+        if temps[i] >= 72:
+            return i
+    return -1
+
+
 # Modify 1: fix first_nice_day_else so it finds the 74 → first_nice_day_else(temps) gives 74
 print(first_nice_day_else(temps))  # → 74
 print(first_nice_day_else([65, 68]))  # → None

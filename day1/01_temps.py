@@ -1,5 +1,5 @@
 # A weather app shows this week's highs in °F. A nice day is 72°F or warmer.
-# Three engineers each wrote a function to find a nice day.
+# Four engineers each wrote a function to find a nice day.
 # Predict each print before you run the file.
 
 temps = [65, 74, 68, 78]
@@ -28,6 +28,13 @@ def first_nice_day_else(temps):
             return None
 
 
+def first_nice_index(temps):
+    for i in range(len(temps)):
+        if temps[i] >= 72:
+            return i
+    return -1
+
+
 print(first_nice_day(temps))
 # Prediction:
 # Actual:
@@ -41,5 +48,13 @@ print(first_nice_day_else(temps))
 # Actual:
 
 print(first_nice_day([65, 68]))
+# Prediction:
+# Actual:
+
+print(first_nice_index(temps))
+# Prediction:
+# Actual:
+
+print(first_nice_index([65, 68]))
 # Prediction:
 # Actual:
