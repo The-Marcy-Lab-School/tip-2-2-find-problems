@@ -1,0 +1,10 @@
+1. Could you stop early?
+
+- total cost of the cart
+- cheapest item
+- the first late bus
+- is anyone vegetarian?
+- does every name start with a capital?
+
+2. Point at where to look, not at what happens.
+
