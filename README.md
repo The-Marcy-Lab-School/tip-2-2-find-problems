@@ -4,7 +4,7 @@
 
 - **Predict first.** In `01` and `02`, write your prediction in the file before you run anything.
 - **Rule slot.** `02` ends with `# Rule:`. Write the rule in your own words when the class stamps it.
-- **Notes before code.** In `04`–`06`, fill in every line of Student Notes before you write the function.
+- **Notes before code.** In every problem file, fill in every line of Student Notes before you write the function.
 - **Extra.** Modify 2 and 3 in `03`, and files marked _extra_, are for when you finish early or for practice outside class.
 - **Stuck rule.** After 5 minutes or two different tries, ask for help. Bring the line, your prediction, what actually happened, and what you tried.
 - **Check-ins.** ✅ means show an instructor before you move on.
@@ -30,27 +30,16 @@ Same lines as the accumulator problems, plus two new ones:
 
 ## Day 1: Find the first match
 
-**Today you'll** find the first item that matches a rule.
+**Today you'll** find the first item that matches a rule, and handle the case where nothing does.
 
-- `01_waits.py`
-- `02_waits.py` ✅
-- `03_waits.py`
-- `04_first_cold_day.py` ✅
-- `05_first_overdue.py` _extra_
+- `01_temps.py`
+- `02_temps.py` ✅
+- `03_temps.py`
+- `04_first_full_bus.py` ✅
+- `05_find_phone.py` _extra_
 - `06_first_word_with_digit.py` _extra_
 
-## Day 2: When nothing matches
-
-**Today you'll** make a find that still works when no item matches.
-
-- `01_waits.py`
-- `02_waits.py` ✅
-- `03_waits.py`
-- `04_first_vowel.py` ✅
-- `05_find_phone.py` _extra_
-- `06_first_free_hour.py` _extra_
-
-## Day 3: The item before and the item after
+## Day 2: The item before and the item after
 
 **Today you'll** compare each item with the one before it or after it, from the first item to the last.
 
@@ -61,13 +50,15 @@ Same lines as the accumulator problems, plus two new ones:
 - `05_first_jump.py` _extra_
 - `06_first_long_gap.py` _extra_
 
-## Day 4: What a find gives back
+## Day 3: Unlabeled problems
 
-**Today you'll** choose what a find gives back, and tell a find apart from the other labels.
+**Today you'll** solve problems that don't say which label they need. Your labels line in Student Notes is your answer.
 
-- `01_names.py`
-- `02_names.py` ✅
-- `03_names.py`
-- `04_any_vegetarian.py` ✅
-- `05_first_in_row.py` _extra_
-- `06_cheapest_after.py` _extra_
+- `01_catering.py`
+- `02_steps.py` ✅
+- `03_theater.py`
+- `04_thermostat.py` ✅
+- `05_meeting_room.py` _extra_
+- `06_travel.py` _extra_
+- `07_playlist.py` _extra_
+- `08_pronunciation.py` _extra_
